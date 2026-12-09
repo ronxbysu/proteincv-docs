@@ -25,6 +25,7 @@ ProteinCV has two sides. The **writing side** marks a CV PDF so that any AI read
 - [0.5.3: visitors counted with Cloudflare Web Analytics](releases/0.5.3) (branch `release-0.5.3`, tag `v0.5.3`)
 - [0.5.4: the website is always light](releases/0.5.4) (branch `release-0.5.4`, tag `v0.5.4`)
 - [0.5.5: Word documents, on the command line](releases/0.5.5) (branch `release-0.5.5`, tag `v0.5.5`)
+- [0.8.8: Protect in the menu, Usage in colour, a shorter home page hero](releases/0.8.8) (branch `release-0.8.8`)
 - [0.8.7: the Instrument look](releases/0.8.7) (branch `release-0.8.7`)
 - [0.8.6: pages that fit one screen, "not shown", and the same runs in every currency](releases/0.8.6) (branch `release-0.8.6`)
 - [0.8.5: a Subscription by the month that pays for Fit Check, an API Subscription, and Usage](releases/0.8.5) (branch `release-0.8.5`)
