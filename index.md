@@ -27,6 +27,7 @@ ProteinCV has two sides. The **writing side** marks a CV PDF so that any AI read
 - [0.5.5: Word documents, on the command line](releases/0.5.5) (branch `release-0.5.5`, tag `v0.5.5`)
 - [0.9.0: the ProteinCV extension for Chrome](releases/0.9.0) (branch `release-0.9.0`)
 - [0.9.1: a button on the job sites you choose](releases/0.9.1) (branch `release-0.9.1`)
+- [0.9.2: the site answers what you do](releases/0.9.2) (branch `release-0.9.2`)
 - [0.8.11: private or company email at sign-up, and fit sessions for Organisations](releases/0.8.11) (branch `release-0.8.11`)
 - [0.8.9: part-of experience, sub-verdicts, interview questions and a seeded Skill list](releases/0.8.9) (branch `release-0.8.9`)
 - [0.8.8: Protect in the menu, Usage in colour, a shorter home page hero](releases/0.8.8) (branch `release-0.8.8`)
